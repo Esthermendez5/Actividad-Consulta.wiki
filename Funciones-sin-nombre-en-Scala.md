@@ -96,12 +96,35 @@
 
 > println(suma)  // Resultado: 15
 
-Comparación entre funciones nombradas y sin nombre
-Nombradas
+### Comparación entre funciones nombradas y sin nombre
 
-Claridad: Al tener un nombre, es más fácil de entender 
-Reusabilidad: Se puede llamar en varias partes del código 
-Desventajas 
+### Nombradas
+
+### Ventajas
+
+* **Claridad:** Al tener un nombre, es más fácil de entender 
+* **Reusabilidad:** Se puede llamar en varias partes del código 
+
+### Desventajas 
+
+* **Código Extra:** Requiere un nombre y tipo de retorno explicito, lo que puede extender el código en casos simples.
+
+### Sin nombre
+
+### Ventajas 
+
+* **Concisión:** son ideales para expresiones rápidas y de un solo uso, especialmente en operaciones funcionales como map, filter, reduce.
+
+* **Flexibilidad:** Permite definir una operación en línea sin necesidad de una definición formal.
+
+### Desventajas
+
+* **Menor legibilidad:** Puede ser difícil de entender.
+
+* **Limitada Reusabilidad:** No se reutilizan en varias partes del código.
+
+### Funciones que hemos revisado hasta el momento 
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -851,10 +874,14 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:36.0pt'>
 <!--StartFragment-->
 
+<p class=MsoNormal><span lang=ES style='font-family:"Courier New";mso-ansi-language:
+ES'><o:p>&nbsp;</o:p></span></p>
 
-Código Extra: Requiere   un nombre y tipo de retorno explicito, lo que puede extender el código en   casos simples.
---
 
+Función | Descripción | Ejemplo con   función sin nombre | Ejemplo con   función con nombre
+-- | -- | -- | --
+product | Calcula el   producto de todos los elementos en una colección. | List(1, 2, 3,   4).product | def   multiplicar(lista: List[Int]) = lista.product
+sum | Calcula la   suma de todos los elementos en una colección. | List(1, 2, 3,   4).sum | def sumar(lista:   List[Int]) = lista.sum
 
 
 
@@ -862,6 +889,23 @@ Código Extra: Requiere   un nombre y tipo de retorno explicito, lo que puede ex
 </body>
 
 </html>
+
+
+### Conclusiones
+
+Las funciones sin nombre en Scala son útiles cuando se necesitan una soluciones rápida y concisa. Son una herramienta práctica y flexible que permite escribir código funcional de forma simple y directa. Gracias a ellas, podemos definir funciones al momento, sin necesidad de darles un nombre, lo cual es muy útil en operaciones comunes como map, filter y reduce. Esto hace que el código sea más claro, ya que se centra directamente en la transformación de los datos. Además, Scala incluye una sintaxis abreviada usando _ como marcador de posición, lo que hace que estas funciones anónimas sean aún más fáciles de escribir y entender.
+
+### Referencias
+
+Sena, M. (2018, abril 24). Comenzar con scala. TechWo. https://medium.com/techwomenc/comenzar-con-scala-6067ea0f358d
+
+Clemente, I. S. (s/f). funciones anónimas y funciones lambda. IES San Clemente. Recuperado el 30 de octubre de 2024, de https://manuais.pages.iessanclemente.net/apuntes/2.programacion/kotlin/03_prog_funcional/31.sintaxisfunciones/313.anonimalambda/index.html
+
+Que son las expresiones lambda y su uso en la programación. (s/f). Tokio School. Recuperado el 30 de octubre de 2024, de https://www.tokioschool.com/noticias/expresiones-lambda-uso-programacion-aplicaciones/
+
+
+
+
 
 
 
